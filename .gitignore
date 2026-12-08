@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+models/
+results/checkpoints/
+.env
+.venv/
+.ipynb_checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth

@@ -1,0 +1,162 @@
+category,business_input,instruction,response
+Marketing Copy,Product: Fruit Juice. Feature: No added sugar. Discount: 5%. Audience: Families. Market: Chennai.,Generate Marketing Copy using only the following business information: Product: Fruit Juice. Feature: No added sugar. Discount: 5%. Audience: Families. Market: Chennai.,Discover Fruit Juice and enjoy No added sugar. Special offer for Families in Chennai: save 5% on your purchase. Shop today!
+Marketing Copy,Product: Smartphone. Feature: 128 GB storage. Discount: 20%. Audience: Families. Market: Chennai.,Generate Marketing Copy using only the following business information: Product: Smartphone. Feature: 128 GB storage. Discount: 20%. Audience: Families. Market: Chennai.,Discover Smartphone and enjoy 128 GB storage. Special offer for Families in Chennai: save 20% on your purchase. Shop today!
+Marketing Copy,Product: Multigrain Biscuits. Feature: Whole grains. Discount: 15%. Audience: New Customers. Market: Ahmedabad.,Generate Marketing Copy using only the following business information: Product: Multigrain Biscuits. Feature: Whole grains. Discount: 15%. Audience: New Customers. Market: Ahmedabad.,Discover Multigrain Biscuits and enjoy Whole grains. Special offer for New Customers in Ahmedabad: save 15% on your purchase. Shop today!
+Marketing Copy,Product: Smart LED TV. Feature: 4K display. Discount: 10%. Audience: Repeat Customers. Market: Hyderabad.,Generate Marketing Copy using only the following business information: Product: Smart LED TV. Feature: 4K display. Discount: 10%. Audience: Repeat Customers. Market: Hyderabad.,Discover Smart LED TV and enjoy 4K display. Special offer for Repeat Customers in Hyderabad: save 10% on your purchase. Shop today!
+Marketing Copy,Product: Organic Turmeric. Feature: Rich colour. Discount: 5%. Audience: Families. Market: Kolkata.,Generate Marketing Copy using only the following business information: Product: Organic Turmeric. Feature: Rich colour. Discount: 5%. Audience: Families. Market: Kolkata.,Discover Organic Turmeric and enjoy Rich colour. Special offer for Families in Kolkata: save 5% on your purchase. Shop today!
+Marketing Copy,Product: Smart LED TV. Feature: 4K display. Discount: 5%. Audience: New Customers. Market: Delhi.,Generate Marketing Copy using only the following business information: Product: Smart LED TV. Feature: 4K display. Discount: 5%. Audience: New Customers. Market: Delhi.,Discover Smart LED TV and enjoy 4K display. Special offer for New Customers in Delhi: save 5% on your purchase. Shop today!
+Marketing Copy,Product: Fruit Juice. Feature: No added sugar. Discount: 15%. Audience: Young Professionals. Market: Delhi.,Generate Marketing Copy using only the following business information: Product: Fruit Juice. Feature: No added sugar. Discount: 15%. Audience: Young Professionals. Market: Delhi.,Discover Fruit Juice and enjoy No added sugar. Special offer for Young Professionals in Delhi: save 15% on your purchase. Shop today!
+Marketing Copy,Product: Smartphone. Feature: 128 GB storage. Discount: 15%. Audience: Premium Customers. Market: Hyderabad.,Generate Marketing Copy using only the following business information: Product: Smartphone. Feature: 128 GB storage. Discount: 15%. Audience: Premium Customers. Market: Hyderabad.,Discover Smartphone and enjoy 128 GB storage. Special offer for Premium Customers in Hyderabad: save 15% on your purchase. Shop today!
+Marketing Copy,Product: Coffee. Feature: Rich flavour. Discount: 20%. Audience: New Customers. Market: Kolkata.,Generate Marketing Copy using only the following business information: Product: Coffee. Feature: Rich flavour. Discount: 20%. Audience: New Customers. Market: Kolkata.,Discover Coffee and enjoy Rich flavour. Special offer for New Customers in Kolkata: save 20% on your purchase. Shop today!
+Marketing Copy,Product: Air Purifier. Feature: HEPA filtration. Discount: 15%. Audience: Families. Market: Kolkata.,Generate Marketing Copy using only the following business information: Product: Air Purifier. Feature: HEPA filtration. Discount: 15%. Audience: Families. Market: Kolkata.,Discover Air Purifier and enjoy HEPA filtration. Special offer for Families in Kolkata: save 15% on your purchase. Shop today!
+Product Description,Product: Premium Tea. Feature: Natural aroma. Price: INR 250.,Generate Product Description using only the following business information: Product: Premium Tea. Feature: Natural aroma. Price: INR 250.,Premium Tea features Natural aroma. Available at INR 250. Explore the product and make an informed purchase.
+Business Report,Product: Air Purifier. Region: Ahmedabad. Monthly sales: INR 355000. Year-on-year growth: 24%.,Generate Business Report using only the following business information: Product: Air Purifier. Region: Ahmedabad. Monthly sales: INR 355000. Year-on-year growth: 24%.,"Monthly Sales Report: Air Purifier. The Ahmedabad market recorded sales of INR 355000, representing 24% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Inverter AC. Region: Chennai. Monthly sales: INR 156000. Year-on-year growth: 14%.,Generate Business Report using only the following business information: Product: Inverter AC. Region: Chennai. Monthly sales: INR 156000. Year-on-year growth: 14%.,"Monthly Sales Report: Inverter AC. The Chennai market recorded sales of INR 156000, representing 14% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Multigrain Biscuits. Region: Mumbai. Monthly sales: INR 429000. Year-on-year growth: 15%.,Generate Business Report using only the following business information: Product: Multigrain Biscuits. Region: Mumbai. Monthly sales: INR 429000. Year-on-year growth: 15%.,"Monthly Sales Report: Multigrain Biscuits. The Mumbai market recorded sales of INR 429000, representing 15% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Air Purifier. Region: Kolkata. Monthly sales: INR 330000. Year-on-year growth: 23%.,Generate Business Report using only the following business information: Product: Air Purifier. Region: Kolkata. Monthly sales: INR 330000. Year-on-year growth: 23%.,"Monthly Sales Report: Air Purifier. The Kolkata market recorded sales of INR 330000, representing 23% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Inverter AC. Region: Kolkata. Monthly sales: INR 223000. Year-on-year growth: 23%.,Generate Business Report using only the following business information: Product: Inverter AC. Region: Kolkata. Monthly sales: INR 223000. Year-on-year growth: 23%.,"Monthly Sales Report: Inverter AC. The Kolkata market recorded sales of INR 223000, representing 23% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Organic Turmeric. Region: Kolkata. Monthly sales: INR 323000. Year-on-year growth: 23%.,Generate Business Report using only the following business information: Product: Organic Turmeric. Region: Kolkata. Monthly sales: INR 323000. Year-on-year growth: 23%.,"Monthly Sales Report: Organic Turmeric. The Kolkata market recorded sales of INR 323000, representing 23% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Air Purifier. Region: Chennai. Monthly sales: INR 214000. Year-on-year growth: 8%.,Generate Business Report using only the following business information: Product: Air Purifier. Region: Chennai. Monthly sales: INR 214000. Year-on-year growth: 8%.,"Monthly Sales Report: Air Purifier. The Chennai market recorded sales of INR 214000, representing 8% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Smart LED TV. Region: Pune. Monthly sales: INR 361000. Year-on-year growth: 25%.,Generate Business Report using only the following business information: Product: Smart LED TV. Region: Pune. Monthly sales: INR 361000. Year-on-year growth: 25%.,"Monthly Sales Report: Smart LED TV. The Pune market recorded sales of INR 361000, representing 25% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Inverter AC. Region: Pune. Monthly sales: INR 332000. Year-on-year growth: 21%.,Generate Business Report using only the following business information: Product: Inverter AC. Region: Pune. Monthly sales: INR 332000. Year-on-year growth: 21%.,"Monthly Sales Report: Inverter AC. The Pune market recorded sales of INR 332000, representing 21% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Business Report,Product: Smart LED TV. Region: Hyderabad. Monthly sales: INR 222000. Year-on-year growth: 18%.,Generate Business Report using only the following business information: Product: Smart LED TV. Region: Hyderabad. Monthly sales: INR 222000. Year-on-year growth: 18%.,"Monthly Sales Report: Smart LED TV. The Hyderabad market recorded sales of INR 222000, representing 18% year-on-year growth. Recommendation: review inventory availability and distribution performance."
+Code Generation,Write Python code to calculate revenue. Units sold: 99. Unit price: 80.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 99. Unit price: 80.,"units = 99
+price = 80
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 421. Unit price: 42000.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 421. Unit price: 42000.,"units = 421
+price = 42000
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 211. Unit price: 18000.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 211. Unit price: 18000.,"units = 211
+price = 18000
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 224. Unit price: 80.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 224. Unit price: 80.,"units = 224
+price = 80
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 495. Unit price: 12000.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 495. Unit price: 12000.,"units = 495
+price = 12000
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 194. Unit price: 199.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 194. Unit price: 199.,"units = 194
+price = 199
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 26. Unit price: 199.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 26. Unit price: 199.,"units = 26
+price = 199
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 152. Unit price: 199.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 152. Unit price: 199.,"units = 152
+price = 199
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 119. Unit price: 110.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 119. Unit price: 110.,"units = 119
+price = 110
+revenue = units * price
+print(revenue)"
+Code Generation,Write Python code to calculate revenue. Units sold: 242. Unit price: 250.,Generate Code Generation using only the following business information: Write Python code to calculate revenue. Units sold: 242. Unit price: 250.,"units = 242
+price = 250
+revenue = units * price
+print(revenue)"
+Presentation,Prepare three slides. Product: Multigrain Biscuits. Market: Delhi. Revenue: INR 485000. Growth: 15%.,Generate Presentation using only the following business information: Prepare three slides. Product: Multigrain Biscuits. Market: Delhi. Revenue: INR 485000. Growth: 15%.,"Slide 1: Business Overview
+- Product: Multigrain Biscuits
+- Market: Delhi
+Slide 2: Sales Performance
+- Revenue: INR 485000
+- Growth: 15%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Fruit Juice. Market: Kolkata. Revenue: INR 145000. Growth: 16%.,Generate Presentation using only the following business information: Prepare three slides. Product: Fruit Juice. Market: Kolkata. Revenue: INR 145000. Growth: 16%.,"Slide 1: Business Overview
+- Product: Fruit Juice
+- Market: Kolkata
+Slide 2: Sales Performance
+- Revenue: INR 145000
+- Growth: 16%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Air Purifier. Market: Chennai. Revenue: INR 233000. Growth: 22%.,Generate Presentation using only the following business information: Prepare three slides. Product: Air Purifier. Market: Chennai. Revenue: INR 233000. Growth: 22%.,"Slide 1: Business Overview
+- Product: Air Purifier
+- Market: Chennai
+Slide 2: Sales Performance
+- Revenue: INR 233000
+- Growth: 22%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Multigrain Biscuits. Market: Bengaluru. Revenue: INR 417000. Growth: 6%.,Generate Presentation using only the following business information: Prepare three slides. Product: Multigrain Biscuits. Market: Bengaluru. Revenue: INR 417000. Growth: 6%.,"Slide 1: Business Overview
+- Product: Multigrain Biscuits
+- Market: Bengaluru
+Slide 2: Sales Performance
+- Revenue: INR 417000
+- Growth: 6%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Organic Turmeric. Market: Bengaluru. Revenue: INR 320000. Growth: 19%.,Generate Presentation using only the following business information: Prepare three slides. Product: Organic Turmeric. Market: Bengaluru. Revenue: INR 320000. Growth: 19%.,"Slide 1: Business Overview
+- Product: Organic Turmeric
+- Market: Bengaluru
+Slide 2: Sales Performance
+- Revenue: INR 320000
+- Growth: 19%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Premium Tea. Market: Chennai. Revenue: INR 482000. Growth: 20%.,Generate Presentation using only the following business information: Prepare three slides. Product: Premium Tea. Market: Chennai. Revenue: INR 482000. Growth: 20%.,"Slide 1: Business Overview
+- Product: Premium Tea
+- Market: Chennai
+Slide 2: Sales Performance
+- Revenue: INR 482000
+- Growth: 20%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Multigrain Biscuits. Market: Hyderabad. Revenue: INR 437000. Growth: 9%.,Generate Presentation using only the following business information: Prepare three slides. Product: Multigrain Biscuits. Market: Hyderabad. Revenue: INR 437000. Growth: 9%.,"Slide 1: Business Overview
+- Product: Multigrain Biscuits
+- Market: Hyderabad
+Slide 2: Sales Performance
+- Revenue: INR 437000
+- Growth: 9%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Fruit Juice. Market: Bengaluru. Revenue: INR 269000. Growth: 22%.,Generate Presentation using only the following business information: Prepare three slides. Product: Fruit Juice. Market: Bengaluru. Revenue: INR 269000. Growth: 22%.,"Slide 1: Business Overview
+- Product: Fruit Juice
+- Market: Bengaluru
+Slide 2: Sales Performance
+- Revenue: INR 269000
+- Growth: 22%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Fruit Juice. Market: Delhi. Revenue: INR 454000. Growth: 23%.,Generate Presentation using only the following business information: Prepare three slides. Product: Fruit Juice. Market: Delhi. Revenue: INR 454000. Growth: 23%.,"Slide 1: Business Overview
+- Product: Fruit Juice
+- Market: Delhi
+Slide 2: Sales Performance
+- Revenue: INR 454000
+- Growth: 23%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Presentation,Prepare three slides. Product: Inverter AC. Market: Hyderabad. Revenue: INR 132000. Growth: 10%.,Generate Presentation using only the following business information: Prepare three slides. Product: Inverter AC. Market: Hyderabad. Revenue: INR 132000. Growth: 10%.,"Slide 1: Business Overview
+- Product: Inverter AC
+- Market: Hyderabad
+Slide 2: Sales Performance
+- Revenue: INR 132000
+- Growth: 10%
+Slide 3: Recommendations
+- Review stock availability
+- Monitor regional sales"
+Personalized Communication,Customer: Customer 038. Segment: Families. Product: Smartphone. Discount: 15%.,Generate Personalized Communication using only the following business information: Customer: Customer 038. Segment: Families. Product: Smartphone. Discount: 15%.,"Dear Customer 038, As part of our Families campaign, we are offering you 15% off Smartphone. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 096. Segment: Families. Product: Fruit Juice. Discount: 15%.,Generate Personalized Communication using only the following business information: Customer: Customer 096. Segment: Families. Product: Fruit Juice. Discount: 15%.,"Dear Customer 096, As part of our Families campaign, we are offering you 15% off Fruit Juice. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 056. Segment: Young Professionals. Product: Smartphone. Discount: 20%.,Generate Personalized Communication using only the following business information: Customer: Customer 056. Segment: Young Professionals. Product: Smartphone. Discount: 20%.,"Dear Customer 056, As part of our Young Professionals campaign, we are offering you 20% off Smartphone. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 052. Segment: Repeat Customers. Product: Smartphone. Discount: 15%.,Generate Personalized Communication using only the following business information: Customer: Customer 052. Segment: Repeat Customers. Product: Smartphone. Discount: 15%.,"Dear Customer 052, As part of our Repeat Customers campaign, we are offering you 15% off Smartphone. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 036. Segment: Young Professionals. Product: Herbal Shampoo. Discount: 15%.,Generate Personalized Communication using only the following business information: Customer: Customer 036. Segment: Young Professionals. Product: Herbal Shampoo. Discount: 15%.,"Dear Customer 036, As part of our Young Professionals campaign, we are offering you 15% off Herbal Shampoo. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 006. Segment: Young Professionals. Product: Smart LED TV. Discount: 5%.,Generate Personalized Communication using only the following business information: Customer: Customer 006. Segment: Young Professionals. Product: Smart LED TV. Discount: 5%.,"Dear Customer 006, As part of our Young Professionals campaign, we are offering you 5% off Smart LED TV. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 051. Segment: Young Professionals. Product: Herbal Shampoo. Discount: 15%.,Generate Personalized Communication using only the following business information: Customer: Customer 051. Segment: Young Professionals. Product: Herbal Shampoo. Discount: 15%.,"Dear Customer 051, As part of our Young Professionals campaign, we are offering you 15% off Herbal Shampoo. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 059. Segment: Repeat Customers. Product: Organic Turmeric. Discount: 10%.,Generate Personalized Communication using only the following business information: Customer: Customer 059. Segment: Repeat Customers. Product: Organic Turmeric. Discount: 10%.,"Dear Customer 059, As part of our Repeat Customers campaign, we are offering you 10% off Organic Turmeric. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 099. Segment: Premium Customers. Product: Air Purifier. Discount: 5%.,Generate Personalized Communication using only the following business information: Customer: Customer 099. Segment: Premium Customers. Product: Air Purifier. Discount: 5%.,"Dear Customer 099, As part of our Premium Customers campaign, we are offering you 5% off Air Purifier. Thank you for shopping with us."
+Personalized Communication,Customer: Customer 028. Segment: Families. Product: Inverter AC. Discount: 10%.,Generate Personalized Communication using only the following business information: Customer: Customer 028. Segment: Families. Product: Inverter AC. Discount: 10%.,"Dear Customer 028, As part of our Families campaign, we are offering you 10% off Inverter AC. Thank you for shopping with us."

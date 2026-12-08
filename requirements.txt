@@ -1,0 +1,12 @@
+torch==2.5.1
+transformers==4.46.3
+datasets==3.1.0
+accelerate==1.1.1
+sentencepiece==0.2.0
+pandas==2.2.3
+numpy==1.26.4
+pyarrow==18.1.0
+streamlit==1.40.2
+rouge-score==0.1.2
+protobuf==5.28.3
+python-pptx==1.0.2
